@@ -26,7 +26,7 @@ from hotness.responses import Response
 class ResponseFailure(Response):
     """
     Class that represents failure response returned from use case.
-    It is send when some exception happen during the use case.
+    It is sent when some exception happens during the use case.
     Defines constants for error types.
 
     Attributes:

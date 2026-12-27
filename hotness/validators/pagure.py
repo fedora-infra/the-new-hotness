@@ -97,7 +97,7 @@ class Pagure(Validator):
                 "stable_only": True,  # If the packager wants to be notified only about
                                       # stable versions received by Anitya
                 "scratch_build": False,  # If the packager wants to run a scratch build or not
-                "retired": False,  # True if the pakage is retired, False if it isn't
+                "retired": False,  # True if the package is retired, False if it isn't
             }
 
         Raises:

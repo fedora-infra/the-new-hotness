@@ -23,8 +23,8 @@ from . import Database
 class Redis(Database):
     """
     Wrapper around redis-py library.
-    It establishes connection with Redis database and allows user to
-    save and retrieves values from it.
+    It establishes connection with Redis database and allows the user to
+    save and retrieve values from it.
 
     Attributes:
         redis (`redis.Redis`): Redis object to use for communication with Redis

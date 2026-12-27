@@ -53,7 +53,7 @@ class PackageScratchBuildUseCase:
             return responses.ResponseFailure.invalid_request_error(request)
         try:
             result = self.builder.build(request.package, request.opts)
-            # Build didn't started and there was no exception
+            # Build didn't start and there was no exception
             # This could happen when there is nothing to build (no changes)
             if result["build_id"] == 0:
                 return responses.ResponseFailure.builder_error(result["message"])

@@ -166,8 +166,8 @@ def load(config_dict: dict) -> dict:
 
     if config["bugzilla"]["api_key"] == DEFAULTS["bugzilla"]["api_key"]:  # type: ignore
         _log.warning(
-            "No authentication method configured for bugzilla."
-            "The-new-hotness will be unable to do any change in bugzilla."
+            "No authentication method configured for bugzilla. "
+            "The-new-hotness will be unable to do any change in bugzilla. "
             "Please check [consumer_config.bugzilla] section in configuration file."
         )
 

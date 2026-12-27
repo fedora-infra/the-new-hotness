@@ -506,7 +506,7 @@ class Koji(Builder):
 
         remote = "%s/%s" % (serverdir, os.path.basename(source))
         _logger.info(
-            "Intiating koji build for %r"
+            "Initiating koji build for %r"
             % dict(name=name, target=self.target_tag, source=remote, opts=self.opts)
         )
         task_id = session.build(

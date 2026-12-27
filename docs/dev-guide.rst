@@ -55,7 +55,7 @@ Development environment
 Using Vagrant
 ^^^^^^^^^^^^^
 
-The best way to set up a development enviroment is to use `Vagrant <https://vagrantup.com/>`_.
+The best way to set up a development environment is to use `Vagrant <https://vagrantup.com/>`_.
 To get started, install Vagrant::
 
     $ sudo dnf install vagrant libvirt vagrant-libvirt vagrant-sshfs ansible
@@ -113,7 +113,7 @@ Next, clone the repository and start containers::
 
 Hotness container starts after the start of containers running services required by the-new-hotness. Usually, it takes around 10-30 seconds depends on the computer power.
 
-.. list-table:: Container Service Informations:
+.. list-table:: Container Service Information:
    :widths: 25 25 50
    :header-rows: 1
 
@@ -141,7 +141,7 @@ Makefile scripts that provide easier container management:
 
 Project files are bound to each other with host and container. Whenever you change any project file from the host or the container, the same change will happen on the opposite side as well.
 
-After connecting to hotness container you can run the applicaton with::
+After connecting to hotness container you can run the application with::
 
     $ fedora-messaging consume
 
@@ -183,7 +183,7 @@ with the ``source.type`` name format, where the ``source`` part of the filename 
 * ``42`` when the change is described in issue ``42``
 * ``PR42`` when the change has been implemented in pull request ``42``, and
   there is no associated issue
-* ``username`` for contributors (``author`` extention). It should be the
+* ``username`` for contributors (``author`` extension). It should be the
   username part of their commit's email address.
 
 And where ``type`` is label of the issue or PR that is named ``type.label``. If the issue or PR is missing a label, please ask maintainer to add one.

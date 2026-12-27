@@ -59,7 +59,7 @@ class FedoraMessaging(Notifier):
             message: Topic for the message
             opts: Additional options for fedora message. Example:
                 {
-                    "body": {} # Body of the message we want to sent. Look at the
+                    "body": {} # Body of the message we want to send. Look at the
                                # hotness_schema for more info
                 }
 

@@ -31,7 +31,7 @@ _logger = logging.getLogger(__name__)
 class Bugzilla(Patcher):
     """
     This class is a wrapper for https://bugzilla.redhat.com/
-    It submit patches to Bugzilla.
+    It submits patches to Bugzilla.
 
     Attributes:
         bugzilla (bugzilla.Bugzilla): Bugzilla session
