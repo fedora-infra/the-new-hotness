@@ -25,7 +25,7 @@ Bellow is the application structure.
 
   * **package.py**
 
-    Internal definition of package. Easily convertable to dict.
+    Internal definition of package. Easily convertible to dict.
 
 Use cases
 ---------

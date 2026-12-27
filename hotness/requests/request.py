@@ -31,7 +31,7 @@ class Request:
 
     def __init__(self) -> None:
         """
-        Class contructor.
+        Class constructor.
         """
         self.errors: List[dict] = []
 

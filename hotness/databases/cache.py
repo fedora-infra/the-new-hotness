@@ -23,7 +23,7 @@ from . import Database
 class Cache(Database):
     """
     Wrapper for the cache for the-new-hotness.
-    It is represented by python dictionary.
+    It is represented by a Python dictionary.
 
     Attributes:
         cache (dict): Dictionary to hold key/value pairs
